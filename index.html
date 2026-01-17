@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Jeopardy - 3 Player Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>JEOPARDY – 3 PLAYER GAME</h1>
+
+<div id="scores">
+    <div>Player 1: <span id="p1">0</span></div>
+    <div>Player 2: <span id="p2">0</span></div>
+    <div>Player 3: <span id="p3">0</span></div>
+</div>
+
+<div class="board">
+    <div class="category">Math</div>
+    <div class="category">Science</div>
+    <div class="category">Computers</div>
+
+    <button onclick="openQuestion(100,'What is 10 + 20?')">100</button>
+    <button onclick="openQuestion(100,'Which planet is red?')">100</button>
+    <button onclick="openQuestion(100,'What does CPU stand for?')">100</button>
+
+    <button onclick="openQuestion(200,'What is 15 × 4?')">200</button>
+    <button onclick="openQuestion(200,'Gas inhaled by plants?')">200</button>
+    <button onclick="openQuestion(200,'What is RAM?')">200</button>
+
+    <button onclick="openQuestion(300,'What is 100 ÷ 4?')">300</button>
+    <button onclick="openQuestion(300,'What is H2O?')">300</button>
+    <button onclick="openQuestion(300,'What is an OS?')">300</button>
+</div>
+
+<!-- Popup -->
+<div id="popup">
+    <div class="popup-content">
+        <h2 id="question-text"></h2>
+        <p>Points: <span id="points"></span></p>
+
+        <select id="player">
+            <option value="1">Player 1</option>
+            <option value="2">Player 2</option>
+            <option value="3">Player 3</option>
+        </select>
+
+        <br><br>
+        <button onclick="correct()">Correct ✅</button>
+        <button onclick="wrong()">Wrong ❌</button>
+        <button onclick="closePopup()">Close</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
